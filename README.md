@@ -67,7 +67,7 @@ I'm a software engineer with deep DevOps expertise who loves diving into complex
   </tr>
   <tr>
     <td>
-      <h3><a href="https://github.com/ozShpigel/candybaby">CandyBaby</a></h3>
+      <h3><a href="https://github.com/lollitot8385/candy-babies">CandyBaby</a></h3>
       <p>AI-powered YouTube Shorts engine — generates candy-themed baby character videos using Google Veo 3.1 (Gemini API), uploads to Google Drive, and publishes to YouTube / TikTok.</p>
       <p>
         <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
