@@ -5,8 +5,8 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Software+Engineer;Architecture+%26+Design+Patterns;DevOps+%26+Cloud+Infrastructure;Building+Reliable+Distributed+Systems" alt="Typing SVG" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ozshpigel)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ozzShpigel)
-![Profile Views](https://komarev.com/ghpvc/?username=ozzShpigel&color=6C63FF&style=flat-square)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ozShpigel)
+![Profile Views](https://komarev.com/ghpvc/?username=ozShpigel&color=6C63FF&style=flat-square)
 
 [About](#about) &bull; [Tech Stack](#tech-stack) &bull; [Projects](#projects) &bull; [Stats](#stats)
 
@@ -53,7 +53,7 @@ I'm a software engineer with deep DevOps expertise who loves diving into complex
 <table>
   <tr>
     <td>
-      <h3><a href="https://github.com/ozzShpigel/job-application-platform">Job Application Platform</a></h3>
+      <h3><a href="https://github.com/ozShpigel/job-application-platform">Job Application Platform</a></h3>
       <p>End-to-end job hunting automation — discovers listings from LinkedIn and Indeed, uses AI to score and match against your profile, monitors email for updates, and provides a unified tracking dashboard.</p>
       <p>
         <img src="https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
@@ -81,7 +81,7 @@ I'm a software engineer with deep DevOps expertise who loves diving into complex
   </tr>
   <tr>
     <td>
-      <h3><a href="https://github.com/ozzShpigel/MicroserviceDemo">MicroserviceDemo</a></h3>
+      <h3><a href="https://github.com/ozShpigel/MicroserviceDemo">MicroserviceDemo</a></h3>
       <p>Two ASP.NET 6 microservices communicating via RabbitMQ, containerized with Docker.</p>
       <p>
         <img src="https://img.shields.io/badge/.NET_6-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
@@ -92,13 +92,13 @@ I'm a software engineer with deep DevOps expertise who loves diving into complex
   </tr>
   <tr>
     <td>
-      <h3><a href="https://github.com/ozzShpigel/ThinkingDiary">ThinkingDiary</a></h3>
+      <h3><a href="https://github.com/ozShpigel/ThinkingDiary">ThinkingDiary</a></h3>
       <p>A personal thinking and journaling application.</p>
     </td>
   </tr>
   <tr>
     <td>
-      <h3><a href="https://github.com/ozzShpigel/GlobalmanticsCore">GlobalmanticsCore</a></h3>
+      <h3><a href="https://github.com/ozShpigel/GlobalmanticsCore">GlobalmanticsCore</a></h3>
       <p>.NET Core application architecture sample.</p>
       <p>
         <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Core" />
@@ -114,14 +114,14 @@ I'm a software engineer with deep DevOps expertise who loves diving into complex
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ozzShpigel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=C9D1D9" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ozzShpigel&show_icons=true&hide_border=true&bg_color=ffffff&title_color=6C63FF&icon_color=6C63FF&text_color=24292f" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ozzShpigel&show_icons=true&hide_border=true" alt="GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ozShpigel&show_icons=true&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=C9D1D9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ozShpigel&show_icons=true&hide_border=true&bg_color=ffffff&title_color=6C63FF&icon_color=6C63FF&text_color=24292f" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ozShpigel&show_icons=true&hide_border=true" alt="GitHub Stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ozzShpigel&hide_border=true&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF&sideLabels=C9D1D9&dates=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ozzShpigel&hide_border=true&background=ffffff&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF&sideLabels=24292f&dates=24292f&currStreakNum=24292f&sideNums=24292f" />
-  <img height="170" src="https://streak-stats.demolab.com/?user=ozzShpigel&hide_border=true" alt="GitHub Streak" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ozShpigel&hide_border=true&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF&sideLabels=C9D1D9&dates=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ozShpigel&hide_border=true&background=ffffff&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF&sideLabels=24292f&dates=24292f&currStreakNum=24292f&sideNums=24292f" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=ozShpigel&hide_border=true" alt="GitHub Streak" />
 </picture>
 
 </div>
