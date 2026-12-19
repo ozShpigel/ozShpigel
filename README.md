@@ -8,8 +8,6 @@ Builder of [nextrole.cloud](https://nextrole.cloud) · [LinkedIn](https://www.li
 
 </div>
 
----
-
 ## About
 
 Software engineer and DevOps engineer. I build AI products that run in production.
@@ -19,8 +17,6 @@ Software engineer and DevOps engineer. I build AI products that run in productio
 - **NCR:** cut release time by 50% with pipelines on Azure, Kubernetes and Terraform.
 
 **Stack:** C# · .NET · TypeScript · Claude · RAG · MCP · Kubernetes · Docker · Azure · Terraform · GitHub Actions · MongoDB
-
----
 
 ## Projects
 
